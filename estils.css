@@ -1,0 +1,134 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #eeeeee;
+    color: #222;
+}
+
+header {
+    background-color: #123d2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px;
+}
+
+nav a:hover {
+    background-color: #328860;
+    border-radius: 4px;
+}
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 85%;
+    border-radius: 6px;
+}
+
+.portada {
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("https://img.olympics.com/images/image/private/t_s_pog_staticContent_hero_lg_2x/f_auto/primary/yliiod8ev54hdrnjnf3e");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 95px 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+
+.portada h2 {
+    font-size: 32px;
+}
+
+.noticies {
+    display: flex;
+    gap: 15px;
+}
+
+.noticia {
+    background-color: #f1f1f1;
+    width: 33%;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.noticia img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+}
+
+.text-noticia {
+    padding: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+td, th {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #286347;
+    color: white;
+}
+
+li {
+    padding: 5px;
+}
+
+.avis {
+    font-size: 13px;
+    color: #777;
+}
+
+form {
+    background-color: #eeeeee;
+    padding: 20px;
+    width: 60%;
+    border-radius: 5px;
+}
+
+input, textarea {
+    padding: 8px;
+    width: 90%;
+    margin-top: 5px;
+}
+
+input[type="submit"] {
+    background-color: #286347;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    width: auto;
+}
+
+footer {
+    background-color: #123d2b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
